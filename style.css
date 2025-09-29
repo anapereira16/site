@@ -1,0 +1,79 @@
+/* Estilos gerais do corpo da página */
+body {
+    font-family: 'Permanent Marker', cursive;
+    background-color: #ffe8d6; /* Cor de papel envelhecido */
+    color: #333;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    border: 5px solid #000;
+    box-shadow: 10px 10px 0px #000;
+}
+
+/* Estilos de cabeçalho e rodapé */
+header h1, header p {
+    font-family: 'Bangers', cursive;
+    text-shadow: 2px 2px 0 #000;
+}
+
+header h1 {
+    font-size: 4em;
+    color: #e53935;
+    margin: 20px 0;
+}
+
+/* Estilo dos botões de navegação */
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.botao-proximo, .botao-anterior {
+    font-family: 'Bangers', cursive;
+    font-size: 1.5em;
+    text-decoration: none;
+    color: #fff;
+    background-color: #e53935;
+    padding: 10px 20px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    text-shadow: 1px 1px 0 #000;
+    transition: transform 0.2s;
+}
+
+.botao-proximo:hover, .botao-anterior:hover {
+    background-color: #c62828;
+    transform: scale(1.05);
+}
+
+.container-imagem {
+    display: flex;
+    justify-content: center; /* Centraliza a imagem horizontalmente */
+    align-items: center;    /* Centraliza a imagem verticalmente */
+    height: 50vh;          /* Define a altura do contêiner para a altura total da tela */
+  }
+
+  body {
+    overflow: hidden;
+  }
+
+  .imagem-menor {
+    width: 80px; /* A imagem terá uma largura fixa de 300 pixels. */
+    height: auto; /* A altura se ajusta automaticamente para não distorcer a imagem. */
+  }
+
+  .capa-img {
+        text-align: center; /* Centraliza verticalmente */
+        width: 100%;  /* Largura do container */
+        width: 100px; /* Define a largura desejada */
+        height: auto; /* Mantém a proporção da imagem */
+        width: 100%; /* Faz a imagem ocupar 100% da largura do contêiner */ 
+        height: auto; /* Mantém a proporçãiso da imagem */ 
+        display: block; /* Remove espaços indesejados abaixo da imagem */ 
+        object-fit: cover; /* Garante que a imagem cubra o espaço, cortando se necessário */
+     }
+      
+      
